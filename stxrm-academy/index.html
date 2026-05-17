@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stxrm Academy — Professional League of Legends Coaching</title>
+  <meta name="description" content="Professional League of Legends coaching by Stxrm. 12 years of experience coaching all ranks, roles and professional teams." />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+
+  <!-- Icon font (Tabler Icons) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@2.44.0/tabler-icons.min.css" />
+</head>
+<body>
+
+  <!-- ── NAV ── -->
+  <nav class="nav">
+    <a href="index.html" class="nav-logo">STXRM <em>·</em> ACADEMY</a>
+    <ul class="nav-links">
+      <li><a href="about.html">About</a></li>
+      <li><a href="index.html#coaching">Coaching</a></li>
+      <li><a href="courses.html">Courses</a></li>
+      <li><a href="https://discord.gg/YOUR_INVITE" target="_blank">Discord</a></li>
+    </ul>
+    <a href="index.html#coaching" class="nav-cta">Book now</a>
+  </nav>
+
+  <!-- ── HERO ── -->
+  <section class="hero">
+    <div class="hero-grid"></div>
+    <div class="hero-glow"></div>
+    <div class="hero-inner">
+      <div class="hero-tag"><span id="heroTag">Professional League of Legends Coach</span></div>
+      <h1 class="hero-name fade-txt on" id="heroName">STXRM<br><em>ACADEMY</em></h1>
+      <p class="hero-sub fade-txt on" id="heroSub">
+        12 years of experience leading professional teams and working with players of all ranks and roles.
+        Whether you're trying to escape Silver, get Master for the first time or even go Pro —
+        this is the place for you.
+      </p>
+      <div class="hero-btns">
+        <a href="#coaching" class="btn-primary" id="cta1">View packages</a>
+        <a href="https://discord.gg/YOUR_INVITE" class="btn-ghost" id="cta2" target="_blank">Join Discord</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── STATS ── -->
+  <div class="stats" id="statsBar">
+    <div class="stat"><div class="stat-num">500<em>+</em></div><div class="stat-label">Students coached</div></div>
+    <div class="stat"><div class="stat-num">92<em>%</em></div><div class="stat-label">Rank up rate</div></div>
+    <div class="stat"><div class="stat-num">12</div><div class="stat-label">Years coaching</div></div>
+    <div class="stat"><div class="stat-num">All</div><div class="stat-label">Ranks & roles</div></div>
+  </div>
+
+  <!-- ── PRICING ── -->
+  <section class="pricing-section" id="coaching">
+    <div class="section-head">
+      <h2 class="section-big" id="pricingTitle">COACHING <em>PACKAGES</em></h2>
+      <p class="section-sub" id="pricingSubtitle">Whether you're a player, coach or team — choose the plan that best fits your goals</p>
+    </div>
+    <div class="aud-bar">
+      <button class="aud-tab active" onclick="switchAudience('players', this)">For Players</button>
+      <button class="aud-tab"        onclick="switchAudience('coaches', this)">For Coaches</button>
+      <button class="aud-tab"        onclick="switchAudience('teams',   this)">For Teams</button>
+    </div>
+    <div class="pricing-grid" id="pricingGrid"></div>
+  </section>
+
+  <!-- ── STUDENT STORIES ── -->
+  <section class="carousel-section">
+    <div class="carousel-section-head">
+      <h2 class="section-big">STUDENT <em>STORIES</em></h2>
+      <p class="section-sub">Real results from real players</p>
+    </div>
+    <div class="carousel-outer">
+      <div class="carousel-3d-wrap" id="carouselWrap">
+        <div class="carousel-3d" id="carousel3d"></div>
+      </div>
+      <div class="fade-left"></div>
+      <div class="fade-right"></div>
+    </div>
+    <div class="carousel-controls">
+      <button class="arrow-btn" id="prev" aria-label="Previous"><i class="ti ti-chevron-left"></i></button>
+      <div class="carousel-dots" id="dots"></div>
+      <button class="arrow-btn" id="next" aria-label="Next"><i class="ti ti-chevron-right"></i></button>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer>
+    <div class="footer">
+      <div>
+        <div class="footer-logo">STXRM <em>·</em> ACADEMY</div>
+        <p class="footer-desc">Professional League of Legends coaching for players, coaches and teams of all levels.</p>
+      </div>
+      <div>
+        <div class="footer-col-title">Navigation</div>
+        <ul class="footer-links">
+          <li><a href="about.html">About</a></li>
+          <li><a href="index.html#coaching">Coaching</a></li>
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="https://discord.gg/YOUR_INVITE" target="_blank">Discord</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Contact</div>
+        <ul class="footer-links">
+          <li><a href="https://discord.gg/YOUR_INVITE" target="_blank">Join Discord</a></li>
+          <li><a href="mailto:hello@stxrmacademy.com">hello@stxrmacademy.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="footer-copy">© 2025 Stxrm Academy. All rights reserved.</span>
+    </div>
+  </footer>
+
+  <!-- Scripts — order matters: data → pricing → carousel → Chart.js -->
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/pricing.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
+  <script src="assets/js/carousel.js"></script>
+
+</body>
+</html>
